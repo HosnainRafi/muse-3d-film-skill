@@ -11,7 +11,7 @@ A skill that lets Muse turn a sentence into a narrated 3D animated film: story, 
 You need Node 20 or newer, Python 3.10 or newer, `ffmpeg` and `curl`.
 
 ```bash
-git clone REPO_URL
+git clone https://github.com/HosnainRafi/muse-3d-film-skill
 muse plugins install ./muse-3d-film-skill
 muse plugins approve making-3d-films
 ```

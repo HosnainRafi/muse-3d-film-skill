@@ -1,0 +1,1 @@
+{ "name": "making-3d-films-deps", "private": true, "type": "module", "dependencies": { "playwright-core": "1.63.0", "three": "0.185.1" } }

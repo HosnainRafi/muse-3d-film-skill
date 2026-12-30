@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "name": "making-3d-films",
+  "displayName": "Making 3D Films",
+  "version": "1.0.0",
+  "description": "Narrated, scored and captioned 3D animated films, made with code only",
+  "compat": { "source": "native", "manifestDir": ".muse-plugin" },
+  "capabilities": {
+    "skills": [{ "id": "making-3d-films", "path": "skills/making-3d-films/SKILL.md" }],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "reminders": []
+  }
+}

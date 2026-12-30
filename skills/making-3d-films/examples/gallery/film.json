@@ -1,0 +1,2 @@
+{ "title": "Gallery of the parts in kit.js", "size": [1280, 720], "samples": 4, "shots": [
+  { "id": "earth", "atleast": 4, "mood": "wonder" }, { "id": "ringed", "atleast": 4, "mood": "wonder" }, { "id": "worlds", "atleast": 4, "mood": "tense" }, { "id": "valley", "atleast": 5, "mood": "hope" }, { "id": "launch", "atleast": 6, "mood": "power", "sounds": [{ "kind": "rumble", "at": 0.8 }] }, { "id": "surfaces", "atleast": 4, "mood": "tender" } ] }

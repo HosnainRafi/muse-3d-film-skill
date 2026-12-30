@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# film <command> <project folder> ... : see SKILL.md, or: film --help
+D="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"; export FILM_HOME="${FILM_HOME:-$HOME/.cache/making-3d-films}"
+if [ "${1:-}" = browser ]; then for b in "${CHROME_PATH:-}" /opt/pw-browsers/chromium "$HOME"/.cache/ms-playwright/chromium-*/chrome-linux*/chrome "$HOME"/Library/Caches/ms-playwright/chromium-*/chrome-mac*/*.app/Contents/MacOS/* "$(command -v google-chrome || true)" "$(command -v chromium || true)" "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"; do [ -n "$b" ] && [ -x "$b" ] && [ ! -d "$b" ] && { echo "$b"; exit 0; }; done; exit 0; fi
+[ -x "$FILM_HOME/venv/bin/python" ] || { echo "Not set up yet. Run: bash $D/setup.sh"; exit 1; }
+export CHROME_PATH="$(bash "$D/film" browser)"; exec "$FILM_HOME/venv/bin/python" "$D/film.py" "$@"

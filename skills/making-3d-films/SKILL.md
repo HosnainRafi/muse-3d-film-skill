@@ -1,6 +1,6 @@
 ---
 name: making-3d-films
-description: Use when the user asks for an animated video, 3D animation, short film, explainer, documentary, story or educational video with narration, music or captions, from an idea, topic or script. Also for silent 3D loops and single 3D scenes. Works offline with code only, without video-model credits or API keys. Not for editing existing footage or for photoreal people.
+description: Use when the user asks for an animated video, 3D animation, short film, explainer, documentary, story or educational video with narration, music or captions, from an idea, topic or script. Also for cartoon characters, creatures, silent 3D loops and single 3D scenes. Works offline with code only, without video-model credits or API keys. Not for editing existing footage or for photoreal people.
 ---
 
 # Making 3D films
@@ -9,6 +9,7 @@ You write the words and the scenes; the scripts here do the rest: a voice, an or
 
 - `film.json`: shots in order, with the narration, mood, sounds and titles of each. Fields: [references/film-json.md](references/film-json.md)
 - `scenes.js`: one exported function per shot, drawn with three.js. Parts, camera and light: [references/scenes.md](references/scenes.md)
+- Films with a hero, an animal or a monster: [references/characters.md](references/characters.md)
 
 `SKILL` below means the folder that holds this file. Use its absolute path.
 
@@ -63,4 +64,4 @@ Do the steps in this order; each one is cheap compared with the next.
 
 ## Honest limits
 
-It draws objects, landscapes, sea, sky, space and machines well. People and animals only work as simple stylised figures or silhouettes: say so and suggest a story told through things and places. The voice speaks only the languages listed in film-json.md. For any other language set `"voice": "none"`: the lines appear as captions, timed for reading, over the music.
+It draws objects, landscapes, sea, sky, space, machines and furry cartoon creatures well. Realistic people do not work: say so and suggest an animal, a creature, or a story told through things and places. There is no lip sync: a narrator speaks. The voice speaks only the languages listed in film-json.md. For any other language set `"voice": "none"`: the lines appear as captions, timed for reading, over the music.

@@ -16,7 +16,7 @@ MOODS = {
     'end':    dict(chords=[4, 5, 1], pad=.6, piano=.6, strings=.75, bass=.6, arp=0, tune=.8),
     'none':   dict(chords=[1], pad=0, piano=0, strings=0, bass=0, arp=0, tune=0),
 }
-SOUNDS = 'rumble whoosh wind waves sparkle bell heartbeat click rain drone'.split()
+SOUNDS = 'rumble whoosh wind waves sparkle bell heartbeat click rain drone engine roar snap'.split()
 SCALE = [0, 2, 4, 5, 7, 9, 11]
 
 def make(d, F, T):
@@ -87,6 +87,11 @@ def make(d, F, T):
         elif kind == 'heartbeat':
             for c in np.arange(0, s - .4, 1.05): [put('fx', t + c + o, np.sin(2 * np.pi * (52 + 30 * np.exp(-clock(.25) * 40)) * clock(.25)) * np.exp(-clock(.25) * 16), 0, g * v) for o, g in ((0, .5), (.28, .33))]
         elif kind == 'click': put('fx', t, filt(noise(.05), 3500) * np.exp(-clock(.05) * 150), 0, .3 * v)
+        elif kind == 'engine':   # a small propeller plane
+            tt = clock(s); f = 74 * (1 + .03 * np.sin(2 * np.pi * .31 * tt) + .012 * np.sin(2 * np.pi * 5.3 * tt)); ph = np.cumsum(f) / SR; y = look(saw[9], ph) * (1 + .55 * np.sin(np.pi * ph)) + .5 * look(saw[9], ph * 1.507) + .5 * noise(s) * (np.sin(2 * np.pi * ph) > .2); put('fx', t, ends(filt(y, 850), .25, .35), 0, .075 * v)
+        elif kind == 'roar':     # a very large animal
+            tt = clock(s); u = tt / s; f = 46 + 44 * np.sin(np.pi * np.minimum(1, u * 1.15)) ** 1.5 + 5 * filt(noise(s), 14) * 12; ph = np.cumsum(f) / SR; y = np.tanh(2.6 * (look(saw[9], ph) * (1 + .8 * look(saw[3], ph * .5)) + .9 * filt(noise(s), 900))); y = sum(g * filt(filt(y, h), l, 'high') for l, h, g in ((40, 190, 1.5), (260, 620, 1.1), (900, 1500, .5), (2300, 3400, .16))); y = np.tanh(1.3 * y * hump(len(tt), .28) ** .8); put('fx', t, y, -.1, .33 * v); put('fx', t + .013, y, .2, .3 * v)
+        elif kind == 'snap': tt = clock(.7); put('fx', t, np.sin(2 * np.pi * (44 * tt + 3.4 * (1 - np.exp(-tt * 26)))) * np.exp(-tt * 7) * 1.4 + filt(filt(noise(.7), 3800), 500, 'high') * np.exp(-tt * 60) * 1.6, 0, .5 * v)
         elif kind == 'drone': tt = clock(s); put('fx', t, ends(sum(np.sin(2 * np.pi * hz(deg(1) - 24) * h * tt + h) / h for h in (1, 2, 3)) * (1 + .3 * np.sin(2 * np.pi * .2 * tt)), 1.5, 1.5), 0, .16 * v)
     for q in F['shots']:
         for x in q.get('sounds', []):

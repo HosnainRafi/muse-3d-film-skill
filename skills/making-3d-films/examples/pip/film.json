@@ -1,0 +1,15 @@
+{
+  "title": "Pip and the Last Star", "size": [1920, 1080], "fps": 24, "samples": 5,
+  "voice": "af_heart", "lang": "en-us", "speed": 0.92,
+  "music": { "key": "D", "tempo": 84, "seed": 6 },
+  "shots": [
+    { "id": "home", "lead": 1.3, "tail": 0.5, "atleast": 4.6, "mood": "hope", "lines": ["Every evening, Pip carries one little star home."], "sounds": [{ "kind": "engine", "level": 0.9 }, { "kind": "whoosh", "at": 0.2, "for": 2.2 }, { "kind": "wind", "level": 0.6 }] },
+    { "id": "pilot", "lead": 0.4, "tail": 1.3, "atleast": 4.3, "mood": "tense", "cut": "hard", "lines": ["But tonight, something was waiting."], "sounds": [{ "kind": "engine", "level": 0.7 }, { "kind": "rumble", "at": 1.0, "for": 3.3, "level": 1.1 }, { "kind": "wind", "level": 0.5 }] },
+    { "id": "rise", "atleast": 3.6, "tail": 0, "mood": "power", "cut": "hard", "lines": [], "sounds": [{ "kind": "roar", "at": 1.0, "for": 2.6, "level": 1.4 }, { "kind": "rumble", "level": 1.1 }, { "kind": "engine", "level": 0.4 }] },
+    { "id": "chase", "atleast": 4.4, "tail": 0, "mood": "power", "cut": "hard", "lines": [], "sounds": [{ "kind": "engine", "level": 1.1 }, { "kind": "snap", "at": 0.75, "level": 0.8 }, { "kind": "snap", "at": 2.2, "level": 0.8 }, { "kind": "whoosh", "at": 1.7, "for": 1.4, "level": 1.2 }, { "kind": "whoosh", "at": 2.7, "for": 1.0, "level": 1.3 }, { "kind": "roar", "at": 3.2, "for": 1.4, "level": 0.9 }] },
+    { "id": "jaws", "atleast": 1.7, "tail": 0, "mood": "none", "cut": "hard", "lines": [], "sounds": [{ "kind": "engine", "level": 0.8 }, { "kind": "roar", "for": 1.5, "level": 0.7 }, { "kind": "snap", "at": 1.45, "level": 1.6 }] },
+    { "id": "fall", "atleast": 4.2, "tail": 0, "mood": "still", "cut": "soft", "lines": [], "sounds": [{ "kind": "sparkle", "level": 1.6 }, { "kind": "wind", "level": 0.5 }, { "kind": "bell", "at": 1.95, "level": 0.7 }] },
+    { "id": "why", "lead": 1.4, "gap": 0.5, "tail": 1.2, "atleast": 6.4, "mood": "heart", "cut": "fade", "lines": ["It was never angry.", "It was only afraid of the dark."], "sounds": [{ "kind": "sparkle", "level": 0.8 }] },
+    { "id": "night", "atleast": 6.6, "tail": 5.6, "mood": "end", "cut": "soft", "lines": [], "card": ["PIP AND THE LAST STAR", "Drawn entirely with code"], "cardy": 0.12, "sounds": [{ "kind": "sparkle", "level": 0.5 }] }
+  ]
+}

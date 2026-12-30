@@ -45,13 +45,16 @@ A processor alone is enough. A 3 minute Full HD film can take one to several hou
 |---|---|
 | `SKILL.md` | How Muse works through a film, step by step |
 | `engine/studio.js` | The camera: smooth edges, motion blur, depth of field, soft shadows, glow, film look |
+| `engine/sculpt.js` | Characters: soft bodies with bones, fur, eyes that look and blink, flying cloth |
 | `engine/kit.js` | Skies, stars, sea, land, trees, rocks, planets, smoke, light beams, materials |
 | `scripts/` | Voice, music, rendering, captions, assembly, checks |
-| `examples/` | A complete short film, and a gallery of all parts |
+| `examples/` | Two complete short films, and a gallery of all parts |
 
 ![The parts](media/gallery.jpg)
 
-It is good at places, objects, nature, machines and space. People and animals only work as simple figures.
+![A small red panda pilot and a giant](media/pip.jpg)
+
+It is good at places, objects, nature, machines, space and furry cartoon creatures. Realistic people do not work.
 
 ## Built with
 

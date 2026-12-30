@@ -42,7 +42,7 @@
 | `cut` | fade | How this shot begins: `hard`, `fade` (short dip to black) or `soft` (longer) |
 | `card` | none | Title and optional second line after the last word. Needs a `tail` of 4 or more. `cardx`, `cardy`: its centre, 0 to 1 from the left and top (0.5, 0.32) |
 | `place` | none | Small label at the top left: name and optional date. `placeat`: seconds from the start |
-| `sounds` | [] | `kind`, `at`, `for`, `level`. Kinds: rumble, whoosh, wind, waves, sparkle, bell, heartbeat, click, rain, drone |
+| `sounds` | [] | `kind`, `at`, `for`, `level`. Kinds: rumble, whoosh, wind, waves, sparkle, bell, heartbeat, click, rain, drone, engine (small plane), roar (giant animal), snap (jaws, a heavy door) |
 
 After any change to lines or lengths run `film voice` again, then `film score`.
 

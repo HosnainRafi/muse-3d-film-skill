@@ -1,6 +1,6 @@
 # scenes.js
 
-Working examples to copy from: `examples/lighthouse/scenes.js` (a complete film: sea, island, building, glass, boats) and `examples/gallery/scenes.js` (planets, rings, forest, mist, rocket with smoke, all materials).
+Working examples to copy from: `examples/lighthouse/scenes.js` (a complete film: sea, island, building, glass, boats) and `examples/gallery/scenes.js` (planets, rings, forest, mist, rocket with smoke, all materials), `examples/pip/` (a cartoon chase with two furry characters, a plane and a sea of clouds).
 
 ```js
 import { THREE, vec, mix, ramp, settle, path, rng } from 'film/studio.js';
